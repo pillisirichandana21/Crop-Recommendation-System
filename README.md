@@ -1,7 +1,7 @@
-# Crop Recommendation System 🌱
+# 🌱 Crop Recommendation System
 
 ## Project Overview
-The Crop Recommendation System is a Machine Learning based project that recommends suitable crops based on soil nutrients and environmental conditions.
+The Crop Recommendation System is a Machine Learning-based project that recommends suitable crops based on soil nutrients and environmental conditions.
 
 ## Problem Statement
 Farmers sometimes find it difficult to select suitable crops based on soil and weather conditions. This project helps suggest suitable crops using machine learning.
@@ -31,9 +31,9 @@ Farmers sometimes find it difficult to select suitable crops based on soil and w
 - Rainfall
 
 ## Project Files
-- `Week1_Crop_Recommendation.ipynb` – Model development notebook.
+- `Week1_Crop_Recommendation_py.ipynb` – Model development notebook.
 - `app.py` – Streamlit application.
-- `crop_model.pkl` – Trained machine learning model.
+- `crop_model (2).pkl` – Trained machine learning model.
 - `crop_columns.pkl` – Feature column information.
 - `requirements.txt` – Required Python libraries.
 
@@ -46,6 +46,10 @@ Farmers sometimes find it difficult to select suitable crops based on soil and w
 2. Run the application:
 
    `streamlit run app.py`
+
+## Project Screenshot
+
+![Crop Recommendation System](Screenshot%20%2834%29.png)
 
 ## Expected Output
 The application predicts a suitable crop based on the provided input values.
