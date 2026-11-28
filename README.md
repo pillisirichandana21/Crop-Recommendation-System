@@ -33,7 +33,7 @@ Farmers sometimes find it difficult to select suitable crops based on soil and w
 ## Project Files
 - `Week1_Crop_Recommendation_py.ipynb` – Model development notebook.
 - `app.py` – Streamlit application.
-- `crop_model (2).pkl` – Trained machine learning model.
+- `crop_model.pkl` – Trained machine learning model.
 - `crop_columns.pkl` – Feature column information.
 - `requirements.txt` – Required Python libraries.
 
