@@ -4,7 +4,7 @@ import joblib
 import pandas as pd
 
 # Load trained model
-model = joblib.load("crop_model.pkl")
+model = joblib.load("crop_model (2).pkl")
 
 # Website title
 st.title("🌱 Crop Recommendation System")
@@ -25,7 +25,6 @@ rainfall = st.number_input("Rainfall", value=100.0)
 
 # Prediction button
 if st.button("Recommend Crop"):
-
     input_data = pd.DataFrame([[
         N, P, K, temperature,
         humidity, ph, rainfall
@@ -36,4 +35,4 @@ if st.button("Recommend Crop"):
 
     prediction = model.predict(input_data)
 
-    st.success("Recommended Crop: " + prediction[0])
+    st.success("Recommended Crop: " + str(prediction[0]))
