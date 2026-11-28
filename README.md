@@ -1,4 +1,4 @@
-# 🌱 Crop Recommendation System
+## 🌱 Crop Recommendation System
 
 ## Project Overview
 The Crop Recommendation System is a Machine Learning-based project that recommends suitable crops based on soil nutrients and environmental conditions.
